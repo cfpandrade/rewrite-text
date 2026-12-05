@@ -1,0 +1,3 @@
+{
+  "saltar": ["^README\\.md$", "^rewrite-text$"]
+}
